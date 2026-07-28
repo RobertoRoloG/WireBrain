@@ -1,0 +1,36 @@
+# Compilados y Binarios
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+
+# Directorios de Construcción
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Datasets pesados (se descargan mediante script)
+kdd_train.csv
+kdd_test.csv
+kdd_sample.csv
+
+# Caché de Python y Entornos
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+env/
+.streamlit/
+
+# Archivos de Sistema
+.DS_Store
+Thumbs.db
